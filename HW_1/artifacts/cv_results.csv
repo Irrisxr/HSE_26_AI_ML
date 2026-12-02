@@ -1,0 +1,6 @@
+model,CV_R2
+Lasso CV,0.5968734842545317
+ElasticNet CV,0.5970466055940393
+Ridge categories CV,0.731121034369601
+Ridge engineered CV,0.8391474883823873
+Ridge engineered log target CV,0.9104916802942544
